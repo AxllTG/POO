@@ -1,0 +1,12 @@
+package aplicacion;
+
+import java.time.LocalDate;
+
+public class Viaje {
+
+	private LocalDate fechaHora;
+	private int distancia;
+	private Vehiculo vehiculos;
+	
+	
+}

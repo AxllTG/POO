@@ -1,0 +1,22 @@
+package aplicacion;
+
+public class Auto extends Vehiculo{
+
+	private static double tarifaBase = 2000;
+	private static double precioPorKm = 500;
+	
+	
+	
+	@Override
+	public double calcularCostoViaje(int distancia) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+	@Override
+	public double calcularPrecioViaje(int distancia) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+}

@@ -1,0 +1,13 @@
+package banco;
+
+import java.time.LocalDate;
+
+public class Tarjeta {
+
+	private int nroTarjeta;
+	private LocalDate validaDesde;
+	private LocalDate validaHasta;
+	private boolean bloqueada;
+	
+	
+}

@@ -1,0 +1,34 @@
+package banco;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class TarjetaCredito extends Tarjeta{
+	
+	private  double limite;
+	private List<Movimiento> movimientos;
+	public TarjetaCredito(double limite, List<Movimiento> movimientos) {
+		super();
+		this.limite = limite;
+		this.movimientos = new ArrayList<Movimiento>();
+	}
+	public double getLimite() {
+		return limite;
+	}
+	public void setLimite(double limite) {
+		this.limite = limite;
+	}
+	public List<Movimiento> getMovimientos() {
+		return movimientos;
+	}
+	public void setMovimientos(List<Movimiento> movimientos) {
+		this.movimientos = movimientos;
+	}
+	
+	
+	
+	
+	
+	
+	
+}

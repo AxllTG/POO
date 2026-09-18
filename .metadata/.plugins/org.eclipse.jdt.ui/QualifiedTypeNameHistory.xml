@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="javax.print.attribute.standard.Fidelity"/>
+    <fullyQualifiedTypeName name="cuentas.SaldoInsuficienteException"/>
+    <fullyQualifiedTypeName name="cuentas.CajaAhorro"/>
+    <fullyQualifiedTypeName name="carlosfontela.utilidades.UtilidadesNumerables"/>
+    <fullyQualifiedTypeName name="carlosfontela.utilidades.DiaSemana"/>
+    <fullyQualifiedTypeName name="java.lang.Override"/>
+    <fullyQualifiedTypeName name="inmobiliaria.CriterioActualizacion"/>
+    <fullyQualifiedTypeName name="java.lang.IllegalAccessError"/>
+    <fullyQualifiedTypeName name="java.time.temporal.ChronoUnit"/>
+    <fullyQualifiedTypeName name="java.time.LocalDate"/>
+    <fullyQualifiedTypeName name="java.lang.IllegalArgumentException"/>
+    <fullyQualifiedTypeName name="java.awt.FlowLayout"/>
+    <fullyQualifiedTypeName name="md.Contribuyente"/>
+    <fullyQualifiedTypeName name="java.time.LocalDateTime"/>
+</qualifiedTypeNameHistroy>

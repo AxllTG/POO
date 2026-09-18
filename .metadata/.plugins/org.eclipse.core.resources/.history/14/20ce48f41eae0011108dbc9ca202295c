@@ -1,0 +1,25 @@
+package aplicacion;
+
+public class Moto extends Vehiculo{
+
+	private static double precioPorKm=200;
+	
+	public Moto(String patente, String modelo) {
+		super(patente, modelo);
+		// TODO Auto-generated constructor stub
+	}
+
+	
+	@Override
+	public double calcularCostoViaje(int distancia) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+	@Override
+	public double calcularPrecioViaje(int distancia) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+}

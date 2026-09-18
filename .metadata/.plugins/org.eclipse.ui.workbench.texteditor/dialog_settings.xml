@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
+		<item key="casesensitive" value="false"/>
+		<item key="wholeword" value="false"/>
+		<item key="isRegEx" value="false"/>
+		<item key="selection" value="ADDITIONAL"/>
+		<list key="findhistory">
+			<item value="ADDITIONAL"/>
+		</list>
+		<list key="replacehistory">
+		</list>
+	</section>
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<list key="findhistory">
+			<item value="igua"/>
+			<item value="difere"/>
+			<item value="agregar"/>
+			<item value="getma"/>
+		</list>
+	</section>
+</section>

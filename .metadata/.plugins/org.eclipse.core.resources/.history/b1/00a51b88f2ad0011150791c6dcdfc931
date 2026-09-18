@@ -1,0 +1,13 @@
+package banco;
+
+import java.util.List;
+
+public class TarjetaCredito {
+	
+	private  double limite;
+	private List<Movimiento> movimientosS;
+	
+	
+	
+	
+}

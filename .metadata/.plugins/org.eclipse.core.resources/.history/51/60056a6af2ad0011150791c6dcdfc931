@@ -1,0 +1,15 @@
+package banco;
+
+public class TarjetaCredito {
+	
+	private  double limite;
+	private Movimiento movientos;
+	public TarjetaCredito(double limite, Movimiento moviento) {
+		super();
+		this.limite = limite;
+		this.moviento = moviento;
+	}
+	
+	
+	
+}

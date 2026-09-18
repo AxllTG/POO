@@ -1,0 +1,14 @@
+1 // Fig. 11.7: PruebaLabel.java
+ 2 // Prueba de LabelFrame.
+ 3 import javax.swing.JFrame;
+ 4 
+ 5 public class PruebaLabel 
+ 6 {
+ 7  public static void main( String args[] )
+ 8  {
+ 9   LabelFrame marcoEtiqueta = new LabelFrame(); // crea objeto LabelFrame
+ 10   marcoEtiqueta.setDefaultCloseOperation( JFrame.EXIT_ON_CLOSE );
+ 11   marcoEtiqueta.setSize(275,180 ); // establece el tamaño del marco
+ 12   marcoEtiqueta.setVisible(true ); // muestra el marco
+ 13  }// fin de main
+ 14 } // fin de la clase PruebaLabel

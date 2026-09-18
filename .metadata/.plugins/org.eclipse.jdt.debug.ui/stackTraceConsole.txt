@@ -1,0 +1,51 @@
+package factura;
+
+public class Factura implements PorPagar {
+
+    private String proveedor;
+    private int numero;
+    private String fecha;
+
+    private Item[] articulos = new Item[10];
+    private int cantidadItems = 0;
+
+    // Clase interna privada
+    private class Item {
+        private String descripcion;
+        private int cantidad;
+        private double precioUnitario;
+
+        public Item(String descripcion, int cantidad, double precioUnitario) {
+            this.descripcion = descripcion;
+            this.cantidad = cantidad;
+            this.precioUnitario = precioUnitario;
+        }
+
+        public double calcularImporte() {
+            return cantidad * precioUnitario;
+        }
+    }
+
+    public Factura(String proveedor, int numero, String fecha) {
+        this.proveedor = proveedor;
+        this.numero = numero;
+        this.fecha = fecha;
+    }
+
+    public void agregarItem(String descripcion, int cantidad, double precioUnitario) {
+        if (cantidadItems < articulos.length) {
+            articulos[cantidadItems++] = new Item(descripcion, cantidad, precioUnitario);
+        } else {
+            System.out.println("No se pueden agregar más items.");
+        }
+    }
+
+    @Override
+    public double obtenerPago() {
+        double total = 0;
+        for (int i = 0; i < cantidadItems; i++) {
+            total += articulos[i].calcularImporte();
+        }
+        return total;
+    }
+}

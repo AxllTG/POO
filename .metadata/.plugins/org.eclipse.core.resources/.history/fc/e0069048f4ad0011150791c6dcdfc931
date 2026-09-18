@@ -1,0 +1,17 @@
+package banco;
+
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
+
+public class TarjetaCredito extends Tarjeta{
+	private double limite;
+	private List<Movimiento> movimientos;
+	
+	
+	public TarjetaCredito(int nroTarjeta, LocalDate validaDesde, LocalDate validaHasta, boolean bloqueada) {
+		super(nroTarjeta, validaDesde, validaHasta, bloqueada);
+		// TODO Auto-generated constructor stub
+	}
+	
+}

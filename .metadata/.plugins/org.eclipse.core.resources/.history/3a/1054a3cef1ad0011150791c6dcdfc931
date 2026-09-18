@@ -1,0 +1,9 @@
+package banco;
+
+public class Movimiento {
+
+	private LocalDate fecha;
+	private String detalle;
+	private double importe;
+	
+}

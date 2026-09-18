@@ -1,0 +1,29 @@
+package banco;
+
+import java.time.LocalDate;
+
+public class Tarjeta implements OperacionBanco {
+
+	private int nroTarjeta;
+	private LocalDate validaDesde;
+	private LocalDate validaHasta;
+	private boolean bloqueada;
+	private CajaAhorro cajaAhorro;
+	private Titular titular;
+
+
+	
+	
+	
+	
+	@Override
+	public double obtenerSaldo() {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+	public void realizarPago(LocalDate fecha, String detalle, double importe) {
+
+	}
+
+}

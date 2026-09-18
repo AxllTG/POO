@@ -1,0 +1,12 @@
+package prueba;
+
+import java.awt.FlowLayout; // especifica cómo se van a ordenar los componentes
+import javax.swing.JFrame; // proporciona las características básicas de una ventana
+import javax.swing.JLabel; // muestra texto e imágenes
+import javax.swing.SwingConstants; // constantes comunes utilizadas con Swing
+import javax.swing.Icon; // interfaz utilizada para manipular imágenes
+import javax.swing.ImageIcon; // carga las imágenes
+
+public class LabelFrame extends JFrame {
+
+}

@@ -1,0 +1,109 @@
+package inmobiliaria;
+
+import java.util.ArrayList;
+import java.util.Date;
+import java.util.List;
+
+public class ContratoAlquiler {
+
+	// private double precio;
+	private final double precioInicial;
+	private double precioVigente;
+	private Date fechaInicio;
+	private Date fechaFin;
+	private List<Inquilino> inquilinos;
+	private static int MAX_INQUILINOS = 3;
+	private CriterioActualizacion criterioActualizacion;
+	private int mesesEntreActualizaciones;
+	private int periodoActualizacionAplicado;
+
+	public ContratoAlquiler(double precio, Date fechaInicio, Date fechaFin, String nombre, String dni)
+			throws Exception {
+		super();
+		this.precioInicial = precio;
+		this.precioVigente = precio;
+		this.fechaInicio = fechaInicio;
+		this.fechaFin = fechaFin;
+		this.inquilinos = new ArrayList<Inquilino>();
+		this.criterioActualizacion = null;
+		this.mesesEntreActualizaciones = 12;
+		this.periodoActualizacionAplicado = 0;
+		agregarInquilino(nombre, dni);
+	}
+
+	public ContratoAlquiler(double precio, Date fechaInicio, Date fechaFin, String nombre, String dni,
+			CriterioActualizacion criterioActualizacion, int mesesEntreActualizaciones) throws Exception {
+
+		this(precio, fechaInicio, fechaFin, nombre, dni);
+		this.criterioActualizacion = criterioActualizacion;
+		this.mesesEntreActualizaciones = mesesEntreActualizaciones;
+	}
+
+	public CriterioActualizacion getCriterioActualizacion() {
+		return criterioActualizacion;
+	}
+
+	public void setCriterioActualizacion(CriterioActualizacion criterioActualizacion) {
+		this.criterioActualizacion = criterioActualizacion;
+	}
+
+	public Inquilino agregarInquilino(String nombre, String dni) throws Exception {
+		if (inquilinos.size() >= MAX_INQUILINOS)
+			throw new Exception();
+		Inquilino i = new Inquilino(nombre, dni);
+		inquilinos.add(i);
+		return i;
+	}
+
+	public double getPrecioInicial() {
+		return precioInicial;
+	}
+	
+	public double getPrecioVigente() {
+		return precioVigente;
+	}
+
+	public void setPrecioVigente(double precioVigente) {
+
+		// Validar que el nuevo precio sea mayor que 0
+		if (precioVigente <= 0) {
+			throw new IllegalArgumentException("El precio vigente debe ser mayor que 0");
+		}
+		this.precioVigente = precioVigente;
+
+	}
+
+	public double getPrecio() {
+	    return precioVigente;  // Para compatibilidad con código existente
+	}		
+	
+
+	public Date getFechaInicio() {
+		return fechaInicio;
+	}
+
+	public void setFechaInicio(Date fechaInicio) {
+		this.fechaInicio = fechaInicio;
+	}
+
+	public Date getFechaFin() {
+		return fechaFin;
+	}
+
+	public void setFechaFin(Date fechaFin) {
+		this.fechaFin = fechaFin;
+	}
+
+	// en este caso se utiliza un clase interna ya que esta es la unica que los usa
+	private class Inquilino {
+		private String nombre;
+		private String dni;
+
+		public Inquilino(String nombre, String dni) {
+			super();
+			this.nombre = nombre;
+			this.dni = dni;
+		}
+
+	}
+}

@@ -1,0 +1,5 @@
+package md.datos.dao.bd;
+
+public class ServicioDaoBd {
+
+}

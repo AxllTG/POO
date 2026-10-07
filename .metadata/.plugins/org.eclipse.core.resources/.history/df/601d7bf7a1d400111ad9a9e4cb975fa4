@@ -1,0 +1,18 @@
+package md.datos.dao.bd;
+
+public class ConexionBD {
+
+	private final String url;
+	private final String usuario;
+	private final String password;
+
+	public ConexionBD(String url, String usuario, String password) {
+		super();
+		this.url = url;
+		this.usuario = usuario;
+		this.password = password;
+	}
+	
+	
+	
+}

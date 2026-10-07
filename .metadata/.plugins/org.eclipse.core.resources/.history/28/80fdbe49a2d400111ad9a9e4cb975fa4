@@ -1,0 +1,19 @@
+package md.datos.dao.bd;
+
+import java.util.List;
+
+import md.datos.dao.UsuarioDAO;
+import md.datos.dto.UsuarioDTO;
+
+public class UsuarioDaoBd implements UsuarioDAO {
+
+	private final ConexionBD conexion;
+	
+	@Override
+	public List<UsuarioDTO> obtenerTodos() throws Exception {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	
+}

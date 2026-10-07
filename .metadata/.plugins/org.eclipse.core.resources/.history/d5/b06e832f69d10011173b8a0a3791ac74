@@ -1,0 +1,5 @@
+package md.ui.impl.cli;
+
+public class CommandLineInterface implements UIEngine{
+
+}

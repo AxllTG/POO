@@ -1,0 +1,199 @@
+{
+  "conversationId": "f50b910f-0b28-43ff-8bd1-1cf3d9529623",
+  "title": "cual es el error?",
+  "requesterUsername": "AxllTG",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "cual es el error?"
+      },
+      "currentDocument": {
+        "uri": "/mensajes-mvc-i18n-base/pom.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "03d83201-120e-420e-b19f-07073ac71240",
+      "role": "user",
+      "timestamp": "2026-10-21T20:36:32.658407300Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "03d83201-120e-420e-b19f-07073ac71240",
+      "role": "copilot",
+      "timestamp": "2026-10-21T20:36:33.713363400Z"
+    },
+    {
+      "message": {
+        "text": "\u003cproject xmlns\u003d\"http://maven.apache.org/POM/4.0.0\"\r\n         xmlns:xsi\u003d\"http://www.w3.org/2001/XMLSchema-instance\"\r\n         xsi:schemaLocation\u003d\"http://maven.apache.org/POM/4.0.0\r\n         https://maven.apache.org/xsd/maven-4.0.0.xsd\"\u003e"
+      },
+      "currentDocument": {
+        "uri": "/mensajes-mvc-i18n-base/pom.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "fa9f8fd3-2f3d-48b1-b6d4-d04e0e321b2b",
+      "role": "user",
+      "timestamp": "2026-10-21T20:36:54.774372600Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "fa9f8fd3-2f3d-48b1-b6d4-d04e0e321b2b",
+      "role": "copilot",
+      "timestamp": "2026-10-21T20:36:54.816926200Z"
+    },
+    {
+      "message": {
+        "text": "cual es el error?"
+      },
+      "currentDocument": {
+        "uri": "/mensajes-mvc-i18n-base/pom.xml"
+      },
+      "references": [
+        {
+          "uri": "/mensajes-mvc-i18n-resuelto/pom.xml"
+        }
+      ],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "54d887a5-5ea3-4bc2-9289-c49227155881",
+      "role": "user",
+      "timestamp": "2026-10-21T20:37:12.170656800Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "54d887a5-5ea3-4bc2-9289-c49227155881",
+      "role": "copilot",
+      "timestamp": "2026-10-21T20:37:12.207323Z"
+    },
+    {
+      "message": {
+        "text": "cual es el error"
+      },
+      "references": [
+        {
+          "uri": "/subte/pom.xml"
+        }
+      ],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "a31fc94b-388a-46ae-9a65-5ec00c19d670",
+      "role": "user",
+      "timestamp": "2026-10-21T20:46:12.612327Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "a31fc94b-388a-46ae-9a65-5ec00c19d670",
+      "role": "copilot",
+      "timestamp": "2026-10-21T20:46:12.661441200Z"
+    }
+  ],
+  "creationDate": "2026-10-21T20:36:32.647290300Z",
+  "lastMessageDate": "2026-10-21T20:46:12.709290600Z"
+}

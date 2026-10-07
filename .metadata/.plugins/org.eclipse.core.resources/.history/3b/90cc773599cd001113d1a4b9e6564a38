@@ -1,0 +1,15 @@
+app.title=Mensajes con MVC
+message.choose=Elegir un mensaje
+message.prompt=Seleccionar...
+message.show=Mostrar
+message.initial=Todavía no hay un mensaje.
+message.required=Seleccionar un mensaje.
+option.BIENVENIDA=Bienvenida
+option.DESPEDIDA=Despedida
+message.BIENVENIDA=¡Bienvenidos a POO!
+message.DESPEDIDA=¡Hasta la próxima clase!
+message.CLEAR=Limpiar.
+cli.exit=Salir
+cli.prompt=Opción: 
+cli.invalid=Opción inválida. Ingresar 1, 2 o 0.
+cli.bye=Hasta luego.

@@ -1,0 +1,225 @@
+/* Copyright (c) Microsoft Corporation. */
+/* Licensed under the MIT license. */
+
+#quick-start-container {
+color: #e9e0f5;
+background-color: #201236;
+}
+
+#quick-start-feature-card {
+color: #e9e0f5;
+background-color: #201236;
+}
+
+#quick-start-feature-card-selected {
+color: #e9e0f5;
+background-color: #321c54;
+}
+
+#quick-start-continue-button {
+color: #ffffff;
+background-color: #0060a9;
+}
+
+#not-supported-referenced-file-name {
+color: #8e5008;
+background-color: #201236;
+}
+
+#normal-referenced-file-name {
+color: #a07dd4;
+background-color: #201236;
+}
+
+#chat-top-banner,
+#chat-top-banner * {
+color: #9a75d1;
+background-color: #150b22;
+}
+
+/* General btn-primary style for dialogs and other components */
+.btn-primary {
+color: #ffffff;
+background-color: #3584f1;
+}
+
+#chat-container > BeforeLoginWelcomeViewer .btn-primary {
+color: #ffffff;
+background-color: #3584f1;
+}
+
+#chat-container,
+#chat-container > LoadingViewer,
+#chat-container > LoadingViewer *,
+#chat-container > BeforeLoginWelcomeViewer,
+#chat-container > BeforeLoginWelcomeViewer *,
+#chat-content-wrapper,
+#chat-content-wrapper > ChatHistoryViewer,
+#chat-content-wrapper > ChatHistoryViewer *,
+#chat-content-wrapper > AfterLoginWelcomeViewer,
+#chat-content-wrapper > AfterLoginWelcomeViewer *,
+#chat-content-wrapper > AgentModeViewer,
+#chat-content-wrapper  > AgentModeViewer *{
+color: #ddd1f0;
+background-color: #150b22;
+}
+
+#chat-action-bar-wrapper,
+#chat-action-bar-wrapper * {
+background-color: #150b22;
+}
+
+#chat-action-bar,
+#chat-action-bar * {
+color: #ddd1f0;
+background-color: #321c54;
+}
+#chat-action-bar CurrentReferencedFile > Label.text-secondary {
+color: #9a75d1;
+}
+
+#chat-container > HandoffContainer,
+#chat-container > HandoffContainer > * {
+background-color: #150b22;
+}
+#chat-container > HandoffContainer > Label.text-secondary {
+color: #9a75d1;
+}
+
+#chat-content-viewer .btn-primary {
+color: #ffffff;
+background-color: #3584f1;
+}
+
+#chat-content-viewer > Composite > CopilotTurnWidget > InvokeToolConfirmationDialog > ScrolledComposite > .bg-command-panel {
+background-color: #321c54;
+}
+
+#chat-content-viewer > Composite > CopilotTurnWidget > .subagent-message-block {
+background-color: #321c54;
+}
+
+#chat-content-viewer > Composite > CopilotTurnWidget > .subagent-message-block > Composite,
+#chat-content-viewer > Composite > CopilotTurnWidget > .subagent-message-block > Composite > SubagentTurnWidget,
+#chat-content-viewer > Composite > CopilotTurnWidget > .subagent-message-block > Composite > SubagentTurnWidget * {
+background-color: #321c54;
+}
+
+/* Override button and command panel styles inside subagent message block */
+#chat-content-viewer > Composite > CopilotTurnWidget > .subagent-message-block .btn-primary {
+color: #ffffff;
+background-color: #3584f1;
+}
+
+#chat-content-viewer > Composite > CopilotTurnWidget > .subagent-message-block .bg-command-panel {
+background-color: #201236;
+}
+
+#chat-content-viewer > Composite > CopilotTurnWidget > AgentStatusLabel > .text-secondary,
+#chat-content-viewer > Composite > CopilotTurnWidget > ThinkingBlock .text-secondary,
+#chat-content-viewer > Composite > CopilotTurnWidget > .subagent-message-block ThinkingBlock .text-secondary,
+#chat-content-viewer > Composite > CopilotTurnWidget > AgentToolCancelLabel > Label.text-secondary,
+#chat-content-viewer > Composite > CopilotTurnWidget > Composite > Label.model-info-label {
+color: #9a75d1;
+}
+
+#chat-content-viewer,
+#chat-content-viewer > Composite,
+#chat-content-viewer > Composite * {
+color: #ddd1f0;
+background-color: #150b22;
+}
+
+#chat-content-viewer > Composite > UserTurnWidget,
+#chat-content-viewer > Composite > UserTurnWidget * {
+color: #ddd1f0;
+background-color: #1c0f2e;
+}
+
+/* Chat history list items - dark theme */
+#chat-history-viewer Composite.chat-history-item,
+#chat-history-viewer Composite.chat-history-item * {
+color: #cdbae8;           /* default/hover exit foreground */
+background-color: #150b22;/* default/hover exit background */
+}
+
+/* Dropdown popup default state */
+#dropdown-popup,
+#dropdown-popup * {
+color: #cdbae8;           /* default/hover exit foreground */
+background-color: #150b22;/* default/hover exit background */
+}
+
+#chat-history-viewer Composite.chat-history-item-current,
+#chat-history-viewer Composite.chat-history-item-current * {
+color: #cdbae8;           /* current item foreground */
+background-color: #1e3447;/* current item background */
+}
+
+/* Hover state should override default/current */
+#chat-history-viewer Composite.chat-history-item-hover,
+#chat-history-viewer Composite.chat-history-item-hover * {
+color: #cdbae8;           /* hover foreground */
+background-color: #291745;/* hover background */
+}
+
+#chat-history-viewer Label.chat-history-item-current-label,
+#chat-history-viewer Label.chat-history-item-date-label,
+#popup-item-default Label.popup-secondary-text,
+#popup-item-selected Label.popup-secondary-text,
+#dropdown-popup Label.popup-secondary-text {
+color: #9a75d1;
+}
+
+/* File Change Summary Bar - File Row Styles */
+#file-row,
+#file-row * {
+color: #ddd1f0;           /* default foreground */
+background-color: #150b22;/* default background */
+}
+
+/* Hover state for file rows */
+#file-row-hover,
+#file-row-hover * {
+color: #ddd1f0;           /* hover foreground */
+background-color: #291745;/* hover background */
+}
+
+.mcp-registry-dialog-actions {
+color: #ddd1f0;
+background-color: #150b22;
+}
+
+/* Next Edit Suggestion - Bottom Bar */
+#nes-bottom-bar,
+#nes-bottom-bar * {
+color: #ddd1f0;
+background-color: #150b22;
+}
+
+/* MCP Server Item */
+.mcp-server-item,
+.mcp-server-item * {
+color: #ddd1f0;
+background-color: #150b22;
+}
+
+/* Todo List Title */
+#todo-list-title,
+#todo-list-title * {
+color: #a07dd4;
+background-color: #150b22;
+}
+
+/* Dropdown popup focused item (mouse hover and keyboard navigation) */
+#popup-item-focused,
+#popup-item-focused * {
+color: #cdbae8;
+background-color: #13386a;
+}
+
+/* Action items in dropdown popups */
+#popup-item-default Label.popup-action-text,
+#popup-item-selected Label.popup-action-text {
+color: #74a7dc;
+}

@@ -1,9 +1,0 @@
-package aplicacion;
-
-public class Conductor {
-
-	private String nombre;
-	private String cuit;
-	private static double porcComisionAplicacion = 30;
-	
-}

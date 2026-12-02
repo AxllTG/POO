@@ -1,7 +1,0 @@
-package md.datos.dao.bd;
-
-public class VehiculoDaoBd implements VehiculoDAOO{
-
-	public final ConexionBD conexion
-	
-}

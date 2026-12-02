@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">
-<refactoring comment="Move element &apos;carlosfontela&apos; to &apos;Figura/src&apos;&#x0D;&#x0A;- Original project: &apos;Figura&apos;&#x0D;&#x0A;- Destination element: &apos;Figura/src&apos;&#x0D;&#x0A;- Original element: &apos;carlosfontela&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move folder" destination="/src" element1="carlosfontela" files="0" flags="589830" folders="1" id="org.eclipse.jdt.ui.move" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1787772625046" units="0" version="1.0"/>
-</session>

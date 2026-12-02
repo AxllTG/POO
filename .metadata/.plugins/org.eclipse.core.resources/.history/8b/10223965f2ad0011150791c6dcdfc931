@@ -1,8 +1,0 @@
-package banco;
-
-public class TarjetaCredito {
-	
-	private  double limite;
-	private Movimiento moviento;
-	
-}

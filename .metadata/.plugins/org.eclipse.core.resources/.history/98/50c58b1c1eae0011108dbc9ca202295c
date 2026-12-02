@@ -1,9 +1,0 @@
-package aplicacion;
-
-public class Vehiculo {
-
-	private String patente;
-	private String modelo;
-	private static double porcComisionVehiculo = 10;
-	
-}

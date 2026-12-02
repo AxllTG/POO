@@ -1,5 +1,0 @@
-package aplicacion;
-
-public class Auto extends Vehiculo{
-
-}

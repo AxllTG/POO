@@ -1,8 +1,0 @@
-package md.datos.dao.bd;
-
-import md.datos.dao.DAOFactory;
-
-public class BdDAOFactory implements DAOFactory{
-
-	
-}

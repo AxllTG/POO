@@ -1,0 +1,3 @@
+jdbc.url=jdbc:postgresql://localhost:5432/mi_db
+jdbc.user=tu_usuario
+jdbc.password=tu_password
